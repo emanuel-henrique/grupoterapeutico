@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-label="Reconectar SER">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F5EFE6" />
+      <stop offset="55%" stop-color="#EFE4D4" />
+      <stop offset="100%" stop-color="#E4DACB" />
+    </linearGradient>
+    <radialGradient id="sun" cx="50%" cy="46%" r="42%">
+      <stop offset="0%" stop-color="#D7A98C" stop-opacity="0.55" />
+      <stop offset="60%" stop-color="#B7C4B6" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#F5EFE6" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#bg)" />
+  <circle cx="600" cy="295" r="320" fill="url(#sun)" />
+
+  <!-- Organic botanical rings -->
+  <circle cx="600" cy="295" r="210" fill="none" stroke="#6B4E3D" stroke-opacity="0.18" stroke-width="1.5" />
+  <circle cx="600" cy="295" r="245" fill="none" stroke="#4E6B5A" stroke-opacity="0.18" stroke-width="1" stroke-dasharray="6 10" />
+
+  <!-- Subtle leaf motif -->
+  <path d="M555 190 C580 155, 620 155, 645 190 C620 205, 580 205, 555 190 Z" fill="#4E6B5A" fill-opacity="0.28" />
+  <path d="M600 162 L600 212" stroke="#4E6B5A" stroke-opacity="0.45" stroke-width="1.5" stroke-linecap="round" />
+
+  <!-- Label -->
+  <text x="600" y="255" text-anchor="middle" font-family="Georgia, serif" font-size="22" letter-spacing="8" fill="#4E6B5A" font-weight="500">
+    GRUPO TERAPÊUTICO
+  </text>
+
+  <!-- Main Title -->
+  <text x="600" y="340" text-anchor="middle" font-family="Georgia, serif" font-size="82" fill="#2B241E" font-weight="400" letter-spacing="-1">
+    Reconectar <tspan fill="#6B4E3D" font-style="italic">SER</tspan>
+  </text>
+
+  <!-- Divider -->
+  <line x1="520" y1="382" x2="680" y2="382" stroke="#6B4E3D" stroke-opacity="0.45" stroke-width="1.5" />
+
+  <!-- Subtitle -->
+  <text x="600" y="424" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="22" fill="#6E6257">
+    Presença · Escuta · Reencontro
+  </text>
+
+  <!-- Subtle badge marking placeholder -->
+  <rect x="498" y="546" width="204" height="32" rx="16" fill="#6B4E3D" fill-opacity="0.1" stroke="#6B4E3D" stroke-opacity="0.22" />
+  <text x="600" y="567" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" letter-spacing="2" fill="#6B4E3D" font-weight="600">
+    IMAGEM DE EXEMPLO
+  </text>
+</svg>

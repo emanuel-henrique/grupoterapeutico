@@ -1,0 +1,120 @@
+@import "tailwindcss";
+
+:root {
+  --background: #f5efe6;
+  --surface: #fffdf9;
+  --surface-muted: #efe8dd;
+  --foreground: #2b241e;
+  --muted: #6e6257;
+  --primary: #6b4e3d;
+  --primary-hover: #543d30;
+  --primary-soft: #f1e7df;
+  --accent: #4e6b5a;
+  --accent-soft: #e6efe9;
+  --border: #e2d7c7;
+  --border-strong: #cdbfab;
+  --danger: #9e3a33;
+  --danger-soft: #faeae8;
+  --warning: #8f5f1a;
+  --warning-soft: #f9f1e2;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-surface: var(--surface);
+  --color-surface-muted: var(--surface-muted);
+  --color-foreground: var(--foreground);
+  --color-muted: var(--muted);
+  --color-primary: var(--primary);
+  --color-primary-hover: var(--primary-hover);
+  --color-primary-soft: var(--primary-soft);
+  --color-accent: var(--accent);
+  --color-accent-soft: var(--accent-soft);
+  --color-border: var(--border);
+  --color-border-strong: var(--border-strong);
+  --color-danger: var(--danger);
+  --color-danger-soft: var(--danger-soft);
+  --color-warning: var(--warning);
+  --color-warning-soft: var(--warning-soft);
+  --font-sans: var(--font-plus-jakarta), system-ui, -apple-system, sans-serif;
+  --font-serif: var(--font-fraunces), Georgia, serif;
+}
+
+html,
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  /* Textura suave de fundo, sem imagem extra */
+  background-image:
+    radial-gradient(1200px 600px at 0% -10%, #efe2d3 0%, transparent 60%),
+    radial-gradient(900px 500px at 110% 10%, #e3ebe4 0%, transparent 55%);
+  background-attachment: fixed;
+}
+
+::selection {
+  background: var(--primary-soft);
+  color: var(--foreground);
+}
+
+:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+}
+
+@layer components {
+  .card {
+    @apply rounded-3xl border border-border bg-surface shadow-[0_1px_2px_rgba(43,36,30,0.04),0_8px_24px_-12px_rgba(43,36,30,0.12)];
+  }
+
+  .label {
+    @apply block text-sm font-medium text-foreground;
+  }
+
+  /* 16px no celular evita o zoom automático do iOS ao focar o campo */
+  .input {
+    @apply block h-12 w-full rounded-xl border border-border bg-background/60 px-3.5 text-base text-foreground transition outline-none placeholder:text-muted/70 focus:border-primary focus:bg-surface focus:ring-4 focus:ring-primary/10 sm:text-[15px];
+  }
+
+  .input[aria-invalid="true"] {
+    @apply border-danger focus:ring-danger/10;
+  }
+
+  /* Contêiner dos campos seguros (iframes) do Mercado Pago */
+  .secure-field {
+    @apply h-12 w-full rounded-xl border border-border bg-background/60 px-3.5 py-3 transition focus-within:border-primary focus-within:bg-surface focus-within:ring-4 focus-within:ring-primary/10;
+  }
+
+  .btn-primary {
+    @apply inline-flex min-h-12 w-full items-center justify-center gap-2 rounded-2xl bg-primary px-6 py-3.5 text-base font-semibold text-white shadow-sm transition hover:bg-primary-hover active:scale-[0.99] disabled:cursor-not-allowed disabled:opacity-60;
+  }
+
+  .btn-secondary {
+    @apply inline-flex min-h-11 w-full items-center justify-center gap-2 rounded-xl border border-border bg-surface px-4 py-2.5 text-sm font-medium text-foreground transition hover:border-border-strong hover:bg-surface-muted;
+  }
+
+  .prose-legal {
+    @apply space-y-8 text-[15px] leading-relaxed text-foreground/90;
+  }
+  .prose-legal h2 {
+    @apply mb-2 font-serif text-xl text-foreground;
+  }
+  .prose-legal ul {
+    @apply list-disc space-y-1.5 pl-5;
+  }
+  .prose-legal p + p {
+    @apply mt-2;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+    animation: none !important;
+  }
+}
