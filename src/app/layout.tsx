@@ -32,9 +32,9 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="pt-BR">
+    <html lang="pt-BR" className={`${plusJakarta.variable} ${fraunces.variable}`}>
       <body
-        className={`${plusJakarta.variable} ${fraunces.variable} min-h-screen bg-background text-foreground antialiased`}
+        className="min-h-dvh bg-background font-sans text-foreground antialiased"
       >
         {children}
       </body>
